@@ -22,10 +22,10 @@ BaselineOfBell >> baseline: spec [
 
 { #category : 'baselines' }
 BaselineOfBell >> setUpDependencies: spec [
-			
-	spec
-		baseline: 'NeoJSON' with: [ spec repository: 'github://ba-st-dependencies/NeoJSON:v20' ];
-		project: 'NeoJSON-Deployment' copyFrom: 'NeoJSON' with: [ spec loads: 'Deployment' ].
+
+  spec
+    baseline: 'NeoJSON' with: [ spec repository: 'github://ba-st-dependencies/NeoJSON:v21' ];
+    project: 'NeoJSON-Deployment' copyFrom: 'NeoJSON' with: [ spec loads: 'Deployment' ]
 ]
 
 { #category : 'baselines' }
@@ -53,7 +53,7 @@ BaselineOfBell >> setUpSUnitPackages: spec [
   spec
     package: 'Bell-SUnit' with: [ spec requires: #( 'Bell-Logging' ) ];
     group: 'Dependent-SUnit-Extensions' with: 'Bell-SUnit'.
-  spec for: #( #'pharo10.x' #'pharo11.x' #'pharo12.x' ) do: [
+  spec for: #'pharo12.x' do: [
       spec
         package: 'Bell-Pharo-10-Extensions';
         group: 'Dependent-SUnit-Extensions' with: 'Bell-Pharo-10-Extensions'
