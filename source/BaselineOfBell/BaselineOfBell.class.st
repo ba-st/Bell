@@ -53,7 +53,7 @@ BaselineOfBell >> setUpSUnitPackages: spec [
   spec
     package: 'Bell-SUnit' with: [ spec requires: #( 'Bell-Logging' ) ];
     group: 'Dependent-SUnit-Extensions' with: 'Bell-SUnit'.
-  spec for: #( #'pharo11.x' #'pharo12.x' ) do: [
+  spec for: #'pharo12.x' do: [
       spec
         package: 'Bell-Pharo-10-Extensions';
         group: 'Dependent-SUnit-Extensions' with: 'Bell-Pharo-10-Extensions'
